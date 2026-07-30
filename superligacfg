@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>SuperLiga Cfg</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f4f4f4;
+    }
+    header {
+      background-color: #222;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+    nav {
+      background-color: #444;
+      display: flex;
+      justify-content: center;
+    }
+    nav a {
+      color: white;
+      padding: 14px 20px;
+      text-decoration: none;
+    }
+    nav a:hover {
+      background-color: #666;
+    }
+    section {
+      padding: 20px;
+    }
+    footer {
+      background-color: #222;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 20px;
+    }
+    .tabla {
+      border-collapse: collapse;
+      width: 100%;
+    }
+    .tabla th, .tabla td {
+      border: 1px solid #ddd;
+      padding: 8px;
+      text-align: center;
+    }
+    .tabla th {
+      background-color: #444;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>SuperLiga Cfg</h1>
+    <p>Competición de Fútbol 11</p>
+  </header>
+
+  <nav>
+    <a href="#equipos">Equipos</a>
+    <a href="#calendario">Calendario</a>
+    <a href="#resultados">Resultados</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section id="equipos">
+    <h2>Equipos</h2>
+    <ul>
+      <li>Alianza FC</li>
+      <li>Deportivo Cfg</li>
+      <li>Estrella Roja</li>
+      <li>Juventud 11</li>
+      <!-- Agrega más equipos aquí -->
+    </ul>
+  </section>
+
+  <section id="calendario">
+    <h2>Calendario</h2>
+    <table class="tabla">
+      <tr>
+        <th>Jornada</th>
+        <th>Partido</th>
+        <th>Fecha</th>
+      </tr>
+      <tr>
+        <td>1</td>
+        <td>Alianza FC vs Deportivo Cfg</td>
+        <td>05/08/2026</td>
+      </tr>
+      <tr>
+        <td>1</td>
+        <td>Estrella Roja vs Juventud 11</td>
+        <td>06/08/2026</td>
+      </tr>
+    </table>
+  </section>
+
+  <section id="resultados">
+    <h2>Resultados</h2>
+    <table class="tabla">
+      <tr>
+        <th>Partido</th>
+        <th>Marcador</th>
+      </tr>
+      <tr>
+        <td>Alianza FC vs Deportivo Cfg</td>
+        <td>2 - 1</td>
+      </tr>
+      <tr>
+        <td>Estrella Roja vs Juventud 11</td>
+        <td>0 - 0</td>
+      </tr>
+    </table>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p>Para inscribir equipos o consultas: <a href="mailto:superliga@cfg.com">superliga@cfg.com</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 SuperLiga Cfg - Todos los derechos reservados</p>
+  </footer>
+</body>
+</html>
